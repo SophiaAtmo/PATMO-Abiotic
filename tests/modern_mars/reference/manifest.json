@@ -1,0 +1,184 @@
+{
+  "retrieved": "2026-09-24",
+  "archive_sha256": "802e445055fff159a5b16873ef14a888c34447de7bd398051e9184209db513df",
+  "reference_code_sha256": "d7462b5beb52521ae83406a20326cd745d0edd87d2d38e743827c549e142ed87",
+  "files": [
+    {
+      "file": "OH.dat",
+      "sha256": "79a8095adab33da26379cff279663c236e43d4c82cc5a49b01f2366e24454f9a",
+      "project_source": "data/xsecs_swri/OH.dat",
+      "url": "https://phidrates.space.swri.edu/",
+      "columns": [
+        "wavelength_angstrom",
+        "tabulated_total_cm2",
+        "O_H_cm2",
+        "O(1D)_H_cm2"
+      ],
+      "note": "Byte-identical copy of PATMO's product-resolved table. The code bins the two partial cross sections and sums the allowed channels for opacity."
+    },
+    {
+      "file": "CO2.dat",
+      "sha256": "9812551877aea5cf7702818ed56913d66f4a8482303fe394f26a35773825581b",
+      "url": "https://github.com/planetarymike/chaffin_natgeo_mars_photochemistry/blob/master/uvxsect/CO2.dat"
+    },
+    {
+      "file": "h2oavgtbl.dat",
+      "sha256": "8568a5c3496887ac5a60c858d27d6707c754ab98a7bddf2ca97e7a0b91f61857",
+      "url": "https://github.com/planetarymike/chaffin_natgeo_mars_photochemistry/blob/master/uvxsect/h2oavgtbl.dat"
+    },
+    {
+      "file": "H2O2.dat",
+      "sha256": "8acd070126cb2bf39ac8a68cc8710b4035f5aa5077c599ebee154983df5bd2c3",
+      "url": "https://github.com/planetarymike/chaffin_natgeo_mars_photochemistry/blob/master/uvxsect/H2O2.dat"
+    },
+    {
+      "file": "O2.dat",
+      "sha256": "38194dcdf6d43483ae2d40f6c1c5b3c70b124edfe9c88c24101afce8d53dab54",
+      "url": "https://github.com/planetarymike/chaffin_natgeo_mars_photochemistry/blob/master/uvxsect/O2.dat"
+    },
+    {
+      "file": "O3.dat",
+      "sha256": "f73a9641ed76790821b0fa46a18ecf441db5c3d780167652f35a73b319019d37",
+      "url": "https://github.com/planetarymike/chaffin_natgeo_mars_photochemistry/blob/master/uvxsect/O3.dat"
+    },
+    {
+      "file": "O3Chap.dat",
+      "sha256": "4660a6bab242f3525f2111624d9cf08b6e61d50147cf0646246df13fea3848de",
+      "url": "https://github.com/planetarymike/chaffin_natgeo_mars_photochemistry/blob/master/uvxsect/O3Chap.dat"
+    },
+    {
+      "file": "130-190.cf4",
+      "sha256": "4028f53d085879ef7d187436d3326e7e80ca5cc8593753fa316d6a3637a1acaf",
+      "url": "https://github.com/planetarymike/chaffin_natgeo_mars_photochemistry/blob/master/uvxsect/130-190.cf4"
+    },
+    {
+      "file": "190-280.cf4",
+      "sha256": "b027af55a6bdd6888dd7c82904347f4411d43db9d1027e3138e8192b82c68665",
+      "url": "https://github.com/planetarymike/chaffin_natgeo_mars_photochemistry/blob/master/uvxsect/190-280.cf4"
+    },
+    {
+      "file": "280-500.cf4",
+      "sha256": "8c8ad5183016671239f106c656dc213994c17b39bd79f0b0ded962415901211a",
+      "url": "https://github.com/planetarymike/chaffin_natgeo_mars_photochemistry/blob/master/uvxsect/280-500.cf4"
+    },
+    {
+      "file": "subgrid/o2_lu_303k.dat",
+      "sha256": "06ae6f990629aaf05de479ed91fd167fe6c63aca9e872088318335ff2f28118a",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Oxygen/O2_Lu%282010%29_303.7K_115-180nm.txt",
+      "upstream_sha256": "cac2420513ebfa3cbd6967d67cc67d21b40790c8ccb2064a40829dc291ace69f",
+      "note": "Unscaled numerical excerpt bracketing 120–130 nm.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/o2_lewis_84k.dat",
+      "sha256": "e08cd07ea7667c0a7ab6ad90922860f9ff7ba981b911719ef66fa41e54c5c7c9",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Oxygen/O2_Lewis%281983%29_84K_121.4-121.9nm.txt",
+      "upstream_sha256": "0ef2ef3255f7e30eb29b96d6310c04867abd38a00925d5a06f556c8f13d4edf9",
+      "note": "Complete Table 1 spectrum at the stated temperature.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/o2_lewis_203k.dat",
+      "sha256": "7720da7a7873cc375df607b925db99fff565f4238d93d0c6f5ea1fa2b7c2380d",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Oxygen/O2_Lewis%281983%29_203K_121.4-121.9nm.txt",
+      "upstream_sha256": "c97840f387247e06bc04fc5b07913ed6ffe2f593cbd6622911234ff5dce1f7e8",
+      "note": "Complete Table 1 spectrum at the stated temperature.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/o2_lewis_288k.dat",
+      "sha256": "3de10dd3430ee74ee4c78222d8de9d6987e1bee428b1082bc12cd294afbcffa5",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Oxygen/O2_Lewis%281983%29_288K_121.4-121.9nm.txt",
+      "upstream_sha256": "c88b0a8994836e407c1751db0ee3be5645023e66eec3350b06db113362534f21",
+      "note": "Complete Table 1 spectrum at the stated temperature.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/h2o_lewis_235k.dat",
+      "sha256": "2e75a8841be4a2096bb8b73572dfc2d168bc4f15dba83561c8569c8d1be0d263",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Hydrogen%2Bwater/H2O_Lewis%281983%29_235K_121.4-121.9nm.txt",
+      "upstream_sha256": "d72fd9188c7a7c33afea2ad93089ef8ff4e970334b0c6426f3f0140b62656433",
+      "note": "Complete low-temperature water spectrum around Lyman-alpha.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/o2_coquart_219k.dat",
+      "sha256": "75e1c1bda3c939712149a310fdcb02f8c7b40f18276ba766e297e4d0120a744a",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Oxygen/O2_Coquart%281990%29_219K_196-205nm%28II%29.txt",
+      "upstream_sha256": "b4c3d8bd7b71727cad143ac90ddb4184b49cfdf6c4cdcabfb7771ef839b3ea96",
+      "note": "Continuum only, SR lines and Rayleigh scattering removed in the source.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/co2_parkinson_195k.dat",
+      "sha256": "6e0f12d97fdaa36951627aa000254e6bbe0d2d66720039a00a70c5baf0b8fc4b",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Carbon-oxides/CO2_Parkinson%282003%29_195K_163-192.5nm.txt",
+      "upstream_sha256": "d331f0e8271749e699b7659c0430eaeba46393541de091f796b7c02ee0341085",
+      "note": "Uncorrected measured high-resolution shape. Applied with the case absorption-only band mean on complete bins.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/co2_yoshino_195k.dat",
+      "sha256": "700bb16d99b3b79577b865db3ad35b16ddb2303667f50904cc6c8cd2490eda7c",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Carbon-oxides/CO2_Yoshino%281996%29_195K_117.8-175.5nm.txt",
+      "upstream_sha256": "eeb60173e441df959509373b4db0a68aba4d1376d9cc54f761fcbe6b8e24fb39",
+      "note": "High resolution absolute photoabsorption near solar Lyman-alpha.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/co2_parkinson_295k.dat",
+      "sha256": "e95ff1d244a9f27576f4b7601cbbf2449d43465316b4a8bb0a5c62c6a4d221af",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Carbon-oxides/CO2_Parkinson%282003%29_295K_163-200nm.txt",
+      "upstream_sha256": "6a1b096adcc7656efb44c169c2594856142d85a13f09fa042704e3d56f528f46",
+      "note": "Uncorrected measured high-resolution shape. Applied with the case absorption-only band mean on complete bins.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/co2_yoshino_295k.dat",
+      "sha256": "51a04763d1459a7670c6cb14416c6e0125241d8e4429ed80645029c6d6aab121",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Carbon-oxides/CO2_Yoshino%281996%29_295K_118.7-175.5nm.txt",
+      "upstream_sha256": "4ae828a765d3e4dc5f4e00d30af6bbdd4b1f7c9e541532293a032f40cf95c13e",
+      "note": "High resolution absolute photoabsorption near solar Lyman-alpha.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/co2_broussard_195k.dat",
+      "sha256": "693c8937f42691c15672732bc87e0e4b67e0413255975e92ee0953c269e8b8c3",
+      "url": "https://raw.githubusercontent.com/abrou009/broussard_2025_co2/main/CO2_195K_recommended",
+      "upstream_sha256": "a5dc950d94d59ccd8431341a63c14b8c72258d9018b038df94bfcc2dc9cb2f22",
+      "note": "Broussard et al. (2025) recommended prescription; repeated tabulated wavelengths averaged. Long-wave extension is an estimate.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/co2_broussard_300k.dat",
+      "sha256": "b3985015cc29d40d9fac5d841fbce6ca0c4e843b9efdb1f5f15db28d8f52cba0",
+      "url": "https://raw.githubusercontent.com/abrou009/broussard_2025_co2/main/CO2_300K_recommended",
+      "upstream_sha256": "ff8e2cde056b4f4f7c6db5e424bbd6b8ea564de72397af518f18645e35b17ec8",
+      "note": "Broussard et al. (2025) recommended prescription; repeated tabulated wavelengths averaged. Long-wave extension is an estimate.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/solar_lya_gunar_2008.dat",
+      "sha256": "353a6c2545e31729e5390bc1b480acd7f46e734be1f214231b3eec91313bad9c",
+      "url": "https://arxiv.org/pdf/2011.01299#page=13",
+      "upstream_sha256": "977a0823f44e4f8a4730b0f9b7877dcb43559305cd17ffa5e907f83123d94def",
+      "note": "Table A.1 columns 1 and 3, quiet Sun SOHO/SUMER 2008 June 24–26. Shape only.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/o2_lu_303k_edge.dat",
+      "sha256": "6c2891600b78c036b835f94a3e832323494b42db197a7f95949701da00d2d602",
+      "url": "https://www.uv-vis-spectral-atlas-mainz.org/uvvis_data/cross_sections/Oxygen/O2_Lu%282010%29_303.7K_115-180nm.txt",
+      "upstream_sha256": "cac2420513ebfa3cbd6967d67cc67d21b40790c8ccb2064a40829dc291ace69f",
+      "note": "Measured shape in the uncovered 175.0–175.4386 nm SR-continuum edge.",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "subgrid/o2_lacoursiere_o1d.dat",
+      "sha256": "03cb7cc69abb8f636dd5b1e681486cee50637fca6068f224d3d31e9511403fcc",
+      "url": "https://doi.org/10.1063/1.477852",
+      "note": "Table II, both wavelength and central O(1D) yield columns (53 measurements). Duplicate wavelengths are preserved here. The code averages repeats and bounds experimental probabilities to [0,1]. Room-temperature yield shape used at all modeled temperatures.",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}
