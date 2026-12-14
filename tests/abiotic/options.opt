@@ -1,0 +1,16 @@
+network = tests/abiotic/reaction_network.ntw
+cellsNumber = 100
+cellThickness = 1000
+photoBinsNumber = 17000
+wavelengMin = 120
+wavelengMax = 800
+zenith_angle = 60
+TOA_para = 0.5
+usePhotochemistry = T
+useHescape = T
+useWaterRemoval = T
+useAerosolformation = T
+gravity_species = SO4:gd(j), S8:2.62d-4
+constant_species = M, CO2
+drydep_species = H2:2.4d-4, H2S:2d-2, CO:1d-8,SO2:1,H2O2:0.2, HO2:1, CH2O:0.1, HCO:1, OH:1, O:1, H:1, CHOCHO:0.3
+emission_species = H2S : 3.85d9/1d5/11d0, SO2 : 10d0*3.85d9/1d5/11d0, CO : 3d9/1d5, H2 : 1d10/1d5, NH3 : 5.3d9/1d5, H2O : 7.569d15/1d5
