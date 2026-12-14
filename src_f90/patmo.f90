@@ -122,7 +122,7 @@ contains
     if (mod(first,20) .eq. 0) then
       call computeRates(TgasAll(:))
       call computePhotoRates(tauAll(:,:))
-      call computeReverseRates(TgasAll(:))
+      !call computeReverseRates(TgasAll(:))
    #IFPATMO_useHescape 
       call computeHescape() 
    #ENDIFPATMO
@@ -923,5 +923,14 @@ contains
    write (ifile, *) time, Hesc, H2esc
  end subroutine patmo_dumpHescape
 #ENDIFPATMO
+ subroutine patmo_dumpFluxes(ifile, time)
+  use patmo_parameters
+  implicit none
+  integer,intent(in)::ifile
+  real*8, intent(in)::time
+  
+  write (ifile, *) time, CH2OFlux, CHOCHOFlux, S8SurFall, SO4SurFall
+
+ end subroutine patmo_dumpFluxes
 
 end module patmo
