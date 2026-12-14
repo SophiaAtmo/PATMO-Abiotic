@@ -155,6 +155,11 @@ contains
     do i = 1, chemSpeciesNumber
         dn(1, i) = dn(1, i) - wetdep(1, i) * n(1, i)
     end do
+
+    !Estimate removal fluxs
+    CHOCHOFlux =-1000*1d2 * ((wetdep(1, patmo_idx_CHOCHO)*n(1,patmo_idx_CHOCHO))+(0.3/(1000*1d2)) * n(1,patmo_idx_CHOCHO))
+    CH2OFlux = -1000*1d2 * ((wetdep(1, patmo_idx_CH2O)*n(1,patmo_idx_CH2O))+(0.1/(1000*1d2)) * n(1,patmo_idx_CH2O))
+
 #IFPATMO_useAerosolformation   
     !aerosol formation
     do i=13,34
